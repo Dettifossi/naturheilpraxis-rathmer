@@ -1,18 +1,10 @@
 {
-  "datum": "30.11.2026",
-  "wetter": "Bedeckt",
+  "datum": "01.12.2026",
+  "wetter": "Nebel",
   "temperatur": "1",
-  "tipp": "Kälte zieht sich zusammen – auch in der Muskulatur und in den Blutgefäßen. Wer zu Verspannungen oder kalten Händen und Füßen neigt, kann mit Rosmarinbädern oder einem wärmenden Fußbad die periphere Durchblutung anregen. Schüßler-Salz Nr. 7 (Magnesium phosphoricum) wird traditionell bei Kältekrämpfen eingesetzt.",
-  "druck_hpa": 1032,
+  "tipp": "Neblige Luft enthält feine Wassertröpfchen, die die Atemwege befeuchten – für manche Menschen angenehm, für Asthmatiker mitunter belastend. Inhalationen mit Salzwasser können die Atemwege unterstützen; bei Kälte zusätzlich einen Mund-Nasen-Schutz beim Draußengehen erwägen.",
+  "druck_hpa": 1031,
   "vorschau": [
-    {
-      "tag": "Di",
-      "datum": "01.12.",
-      "wetter": "Teils bewölkt",
-      "tmin": 2,
-      "tmax": 5,
-      "druck": 1027
-    },
     {
       "tag": "Mi",
       "datum": "02.12.",
@@ -25,9 +17,17 @@
       "tag": "Do",
       "datum": "03.12.",
       "wetter": "Bedeckt",
-      "tmin": 6,
+      "tmin": 2,
       "tmax": 6,
-      "druck": 1030
+      "druck": 1035
+    },
+    {
+      "tag": "Fr",
+      "datum": "04.12.",
+      "wetter": "Teils bewölkt",
+      "tmin": 2,
+      "tmax": 2,
+      "druck": 1039
     }
   ]
 }
