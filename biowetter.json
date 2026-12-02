@@ -1,18 +1,10 @@
 {
-  "datum": "01.12.2026",
+  "datum": "02.12.2026",
   "wetter": "Bedeckt",
   "temperatur": "3",
-  "tipp": "An kühlen Tagen braucht der Körper etwas mehr Energie für die Wärmeregulation. Warme, leicht verdauliche Mahlzeiten – Suppen, gedünstetes Wurzelgemüse, Hirse oder Hafer – unterstützen den Organismus besser als Rohkost, die bei Kälte mehr Verdauungsenergie kostet.",
-  "druck_hpa": 1031,
+  "tipp": "Kühle Temperaturen sind ein bewährter Trainingsreiz für das Immunsystem – wenn man sie dosiert nutzt. Wechselduschen nach Kneipp, beginnend warm und endend kühl, können die Durchblutung und die körpereigene Abwehr unterstützen. Wichtig: Im Anschluss gut aufwärmen.",
+  "druck_hpa": 1032,
   "vorschau": [
-    {
-      "tag": "Mi",
-      "datum": "02.12.",
-      "wetter": "Bedeckt",
-      "tmin": 4,
-      "tmax": 7,
-      "druck": 1027
-    },
     {
       "tag": "Do",
       "datum": "03.12.",
@@ -25,9 +17,17 @@
       "tag": "Fr",
       "datum": "04.12.",
       "wetter": "Bedeckt",
-      "tmin": 4,
-      "tmax": 4,
-      "druck": 1039
+      "tmin": 2,
+      "tmax": 6,
+      "druck": 1038
+    },
+    {
+      "tag": "Sa",
+      "datum": "05.12.",
+      "wetter": "Teils bewölkt",
+      "tmin": 2,
+      "tmax": 2,
+      "druck": 1037
     }
   ]
 }
