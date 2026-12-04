@@ -1,18 +1,10 @@
 {
-  "datum": "03.12.2026",
-  "wetter": "Bedeckt",
+  "datum": "04.12.2026",
+  "wetter": "Nebel",
   "temperatur": "4",
-  "tipp": "Bei kühlem Wetter freut sich der Körper über wärmende Kräutertees: Ingwer, Zimt und Thymian gelten traditionell als erwärmend und kreislaufanregend. Ein Becher morgens nüchtern genossen kann den Start in den Tag erleichtern.",
-  "druck_hpa": 1039,
+  "tipp": "Neblige Luft enthält feine Wassertröpfchen, die die Atemwege befeuchten – für manche Menschen angenehm, für Asthmatiker mitunter belastend. Inhalationen mit Salzwasser können die Atemwege unterstützen; bei Kälte zusätzlich einen Mund-Nasen-Schutz beim Draußengehen erwägen.",
+  "druck_hpa": 1040,
   "vorschau": [
-    {
-      "tag": "Fr",
-      "datum": "04.12.",
-      "wetter": "Bedeckt",
-      "tmin": 4,
-      "tmax": 6,
-      "druck": 1039
-    },
     {
       "tag": "Sa",
       "datum": "05.12.",
@@ -24,10 +16,18 @@
     {
       "tag": "So",
       "datum": "06.12.",
+      "wetter": "Bedeckt",
+      "tmin": 1,
+      "tmax": 2,
+      "druck": 1040
+    },
+    {
+      "tag": "Mo",
+      "datum": "07.12.",
       "wetter": "Teils bewölkt",
-      "tmin": 0,
-      "tmax": 0,
-      "druck": 1038
+      "tmin": 2,
+      "tmax": 2,
+      "druck": 1042
     }
   ]
 }
