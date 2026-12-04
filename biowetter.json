@@ -1,32 +1,32 @@
 {
   "datum": "04.12.2026",
-  "wetter": "Nebel",
-  "temperatur": "4",
-  "tipp": "Neblige Luft enthält feine Wassertröpfchen, die die Atemwege befeuchten – für manche Menschen angenehm, für Asthmatiker mitunter belastend. Inhalationen mit Salzwasser können die Atemwege unterstützen; bei Kälte zusätzlich einen Mund-Nasen-Schutz beim Draußengehen erwägen.",
+  "wetter": "Bedeckt",
+  "temperatur": "2",
+  "tipp": "Kälte zieht sich zusammen – auch in der Muskulatur und in den Blutgefäßen. Wer zu Verspannungen oder kalten Händen und Füßen neigt, kann mit Rosmarinbädern oder einem wärmenden Fußbad die periphere Durchblutung anregen. Schüßler-Salz Nr. 7 (Magnesium phosphoricum) wird traditionell bei Kältekrämpfen eingesetzt.",
   "druck_hpa": 1040,
   "vorschau": [
     {
       "tag": "Sa",
       "datum": "05.12.",
-      "wetter": "Bedeckt",
-      "tmin": 1,
-      "tmax": 4,
+      "wetter": "Teils bewölkt",
+      "tmin": 0,
+      "tmax": 5,
       "druck": 1037
     },
     {
       "tag": "So",
       "datum": "06.12.",
       "wetter": "Bedeckt",
-      "tmin": 1,
+      "tmin": 0,
       "tmax": 2,
-      "druck": 1040
+      "druck": 1041
     },
     {
       "tag": "Mo",
       "datum": "07.12.",
-      "wetter": "Teils bewölkt",
-      "tmin": 2,
-      "tmax": 2,
+      "wetter": "Nebel",
+      "tmin": 1,
+      "tmax": 1,
       "druck": 1042
     }
   ]
