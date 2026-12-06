@@ -1,18 +1,10 @@
 {
-  "datum": "05.12.2026",
-  "wetter": "Nebel",
-  "temperatur": "-2",
-  "tipp": "Nebel bedeutet hohe Luftfeuchtigkeit und oft auch kühle Temperaturen. Wer zu Gelenkbeschwerden neigt, sollte sich warm kleiden und die Gelenke in Bewegung halten – sanfte Mobilisierungsübungen am Morgen helfen, Steifheit zu lösen. Rosmarin-Einreibungen gelten traditionell als durchblutungsfördernd.",
-  "druck_hpa": 1039,
+  "datum": "06.12.2026",
+  "wetter": "Bedeckt",
+  "temperatur": "-1",
+  "tipp": "Kühle Temperaturen sind ein bewährter Trainingsreiz für das Immunsystem – wenn man sie dosiert nutzt. Wechselduschen nach Kneipp, beginnend warm und endend kühl, können die Durchblutung und die körpereigene Abwehr unterstützen. Wichtig: Im Anschluss gut aufwärmen.",
+  "druck_hpa": 1041,
   "vorschau": [
-    {
-      "tag": "So",
-      "datum": "06.12.",
-      "wetter": "Bedeckt",
-      "tmin": 0,
-      "tmax": 3,
-      "druck": 1040
-    },
     {
       "tag": "Mo",
       "datum": "07.12.",
@@ -26,8 +18,16 @@
       "datum": "08.12.",
       "wetter": "Bedeckt",
       "tmin": 4,
-      "tmax": 4,
-      "druck": 1036
+      "tmax": 5,
+      "druck": 1031
+    },
+    {
+      "tag": "Mi",
+      "datum": "09.12.",
+      "wetter": "Bedeckt",
+      "tmin": 5,
+      "tmax": 5,
+      "druck": 1023
     }
   ]
 }
