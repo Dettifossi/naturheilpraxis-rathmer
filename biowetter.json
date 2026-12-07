@@ -1,33 +1,33 @@
 {
-  "datum": "06.12.2026",
+  "datum": "07.12.2026",
   "wetter": "Nebel",
-  "temperatur": "-4",
-  "tipp": "Nebelwetter kann die Stimmung drücken – weniger Licht bedeutet weniger Serotonin. Lichttherapie (Tageslichtlampe morgens), Bewegung im Freien auch bei Nebel und gesellige Aktivitäten können gegensteuern. Safran gilt in der traditionellen Medizin als stimmungsaufhellend.",
-  "druck_hpa": 1042,
+  "temperatur": "1",
+  "tipp": "Neblige Luft enthält feine Wassertröpfchen, die die Atemwege befeuchten – für manche Menschen angenehm, für Asthmatiker mitunter belastend. Inhalationen mit Salzwasser können die Atemwege unterstützen; bei Kälte zusätzlich einen Mund-Nasen-Schutz beim Draußengehen erwägen.",
+  "druck_hpa": 1040,
   "vorschau": [
-    {
-      "tag": "Mo",
-      "datum": "07.12.",
-      "wetter": "Bedeckt",
-      "tmin": 2,
-      "tmax": 4,
-      "druck": 1040
-    },
     {
       "tag": "Di",
       "datum": "08.12.",
       "wetter": "Bedeckt",
       "tmin": 3,
-      "tmax": 5,
-      "druck": 1032
+      "tmax": 4,
+      "druck": 1033
     },
     {
       "tag": "Mi",
       "datum": "09.12.",
       "wetter": "Bedeckt",
-      "tmin": 5,
-      "tmax": 5,
-      "druck": 1025
+      "tmin": 4,
+      "tmax": 8,
+      "druck": 1018
+    },
+    {
+      "tag": "Do",
+      "datum": "10.12.",
+      "wetter": "Bedeckt",
+      "tmin": 7,
+      "tmax": 7,
+      "druck": 1016
     }
   ]
 }
