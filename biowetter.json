@@ -3,7 +3,7 @@
   "wetter": "Bedeckt",
   "temperatur": "1",
   "tipp": "Kälte zieht sich zusammen – auch in der Muskulatur und in den Blutgefäßen. Wer zu Verspannungen oder kalten Händen und Füßen neigt, kann mit Rosmarinbädern oder einem wärmenden Fußbad die periphere Durchblutung anregen. Schüßler-Salz Nr. 7 (Magnesium phosphoricum) wird traditionell bei Kältekrämpfen eingesetzt.",
-  "druck_hpa": 1037,
+  "druck_hpa": 1034,
   "vorschau": [
     {
       "tag": "Mi",
@@ -11,7 +11,7 @@
       "wetter": "Bedeckt",
       "tmin": 4,
       "tmax": 8,
-      "druck": 1018
+      "druck": 1019
     },
     {
       "tag": "Do",
@@ -19,7 +19,7 @@
       "wetter": "Regen",
       "tmin": 6,
       "tmax": 9,
-      "druck": 1010
+      "druck": 1009
     },
     {
       "tag": "Fr",
@@ -27,7 +27,7 @@
       "wetter": "Bedeckt",
       "tmin": 6,
       "tmax": 6,
-      "druck": 1006
+      "druck": 1005
     }
   ]
 }
