@@ -1,22 +1,14 @@
 {
-  "datum": "09.12.2026",
+  "datum": "10.12.2026",
   "wetter": "Bedeckt",
-  "temperatur": "4",
-  "tipp": "An kühlen Tagen braucht der Körper etwas mehr Energie für die Wärmeregulation. Warme, leicht verdauliche Mahlzeiten – Suppen, gedünstetes Wurzelgemüse, Hirse oder Hafer – unterstützen den Organismus besser als Rohkost, die bei Kälte mehr Verdauungsenergie kostet.",
+  "temperatur": "7",
+  "tipp": "Heizungsluft trocknet die Schleimhäute aus. Zimmerpflanzen, eine Schale Wasser auf der Heizung oder ein Luftbefeuchter halten die Raumluft feucht und schützen die Atemwege. Nasenspülungen mit Salzwasser sind ein einfaches und hochwirksames Mittel gegen trockene Nasenschleimhäute.",
   "druck_hpa": 1015,
   "vorschau": [
     {
-      "tag": "Do",
-      "datum": "10.12.",
-      "wetter": "Regen",
-      "tmin": 6,
-      "tmax": 10,
-      "druck": 1007
-    },
-    {
       "tag": "Fr",
       "datum": "11.12.",
-      "wetter": "Teils bewölkt",
+      "wetter": "Bedeckt",
       "tmin": 3,
       "tmax": 6,
       "druck": 1011
@@ -24,7 +16,15 @@
     {
       "tag": "Sa",
       "datum": "12.12.",
-      "wetter": "Teils bewölkt",
+      "wetter": "Bedeckt",
+      "tmin": 2,
+      "tmax": 5,
+      "druck": 1019
+    },
+    {
+      "tag": "So",
+      "datum": "13.12.",
+      "wetter": "Bedeckt",
       "tmin": 3,
       "tmax": 3,
       "druck": 1017
