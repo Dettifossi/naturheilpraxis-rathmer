@@ -1,14 +1,14 @@
 {
   "datum": "10.12.2026",
   "wetter": "Bedeckt",
-  "temperatur": "7",
-  "tipp": "Heizungsluft trocknet die Schleimhäute aus. Zimmerpflanzen, eine Schale Wasser auf der Heizung oder ein Luftbefeuchter halten die Raumluft feucht und schützen die Atemwege. Nasenspülungen mit Salzwasser sind ein einfaches und hochwirksames Mittel gegen trockene Nasenschleimhäute.",
-  "druck_hpa": 1014,
+  "temperatur": "9",
+  "tipp": "Sinkender Luftdruck – oft spürbar als Schwere im Kopf, Müdigkeit oder Gelenksschmerzen – ist ein Zeichen für den Körper, auf sich zu achten. Weniger Koffein, mehr Wasser und leichte Bewegung in ruhigem Tempo können helfen, die Anpassungsphase gut zu überbrücken.",
+  "druck_hpa": 998,
   "vorschau": [
     {
       "tag": "Fr",
       "datum": "11.12.",
-      "wetter": "Teils bewölkt",
+      "wetter": "Bedeckt",
       "tmin": 3,
       "tmax": 6,
       "druck": 1011
@@ -25,9 +25,9 @@
       "tag": "So",
       "datum": "13.12.",
       "wetter": "Bedeckt",
-      "tmin": 4,
-      "tmax": 4,
-      "druck": 1017
+      "tmin": 3,
+      "tmax": 3,
+      "druck": 1016
     }
   ]
 }
