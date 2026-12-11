@@ -1,23 +1,23 @@
 {
   "datum": "11.12.2026",
-  "wetter": "Teils bewölkt",
-  "temperatur": "2",
+  "wetter": "Bedeckt",
+  "temperatur": "3",
   "tipp": "Bei kühlem Wetter freut sich der Körper über wärmende Kräutertees: Ingwer, Zimt und Thymian gelten traditionell als erwärmend und kreislaufanregend. Ein Becher morgens nüchtern genossen kann den Start in den Tag erleichtern.",
-  "druck_hpa": 1007,
+  "druck_hpa": 1014,
   "vorschau": [
     {
       "tag": "Sa",
       "datum": "12.12.",
       "wetter": "Bedeckt",
       "tmin": 2,
-      "tmax": 5,
+      "tmax": 6,
       "druck": 1019
     },
     {
       "tag": "So",
       "datum": "13.12.",
       "wetter": "Bedeckt",
-      "tmin": 3,
+      "tmin": 4,
       "tmax": 8,
       "druck": 1012
     },
@@ -27,7 +27,7 @@
       "wetter": "Bedeckt",
       "tmin": 7,
       "tmax": 7,
-      "druck": 1017
+      "druck": 1016
     }
   ]
 }
