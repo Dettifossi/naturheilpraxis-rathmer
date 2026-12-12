@@ -1,23 +1,15 @@
 {
-  "datum": "11.12.2026",
-  "wetter": "Bedeckt",
+  "datum": "12.12.2026",
+  "wetter": "Teils bewölkt",
   "temperatur": "3",
-  "tipp": "Bei kühlem Wetter freut sich der Körper über wärmende Kräutertees: Ingwer, Zimt und Thymian gelten traditionell als erwärmend und kreislaufanregend. Ein Becher morgens nüchtern genossen kann den Start in den Tag erleichtern.",
-  "druck_hpa": 1014,
+  "tipp": "Kälte zieht sich zusammen – auch in der Muskulatur und in den Blutgefäßen. Wer zu Verspannungen oder kalten Händen und Füßen neigt, kann mit Rosmarinbädern oder einem wärmenden Fußbad die periphere Durchblutung anregen. Schüßler-Salz Nr. 7 (Magnesium phosphoricum) wird traditionell bei Kältekrämpfen eingesetzt.",
+  "druck_hpa": 1018,
   "vorschau": [
-    {
-      "tag": "Sa",
-      "datum": "12.12.",
-      "wetter": "Bedeckt",
-      "tmin": 2,
-      "tmax": 6,
-      "druck": 1019
-    },
     {
       "tag": "So",
       "datum": "13.12.",
       "wetter": "Bedeckt",
-      "tmin": 4,
+      "tmin": 3,
       "tmax": 8,
       "druck": 1012
     },
@@ -26,8 +18,16 @@
       "datum": "14.12.",
       "wetter": "Bedeckt",
       "tmin": 7,
-      "tmax": 7,
-      "druck": 1016
+      "tmax": 9,
+      "druck": 1018
+    },
+    {
+      "tag": "Di",
+      "datum": "15.12.",
+      "wetter": "Bedeckt",
+      "tmin": 9,
+      "tmax": 9,
+      "druck": 1021
     }
   ]
 }
