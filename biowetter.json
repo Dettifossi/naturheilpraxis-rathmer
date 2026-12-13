@@ -1,24 +1,16 @@
 {
-  "datum": "12.12.2026",
+  "datum": "13.12.2026",
   "wetter": "Bedeckt",
-  "temperatur": "4",
-  "tipp": "Kälte zieht sich zusammen – auch in der Muskulatur und in den Blutgefäßen. Wer zu Verspannungen oder kalten Händen und Füßen neigt, kann mit Rosmarinbädern oder einem wärmenden Fußbad die periphere Durchblutung anregen. Schüßler-Salz Nr. 7 (Magnesium phosphoricum) wird traditionell bei Kältekrämpfen eingesetzt.",
-  "druck_hpa": 1019,
+  "temperatur": "3",
+  "tipp": "An kühlen Tagen braucht der Körper etwas mehr Energie für die Wärmeregulation. Warme, leicht verdauliche Mahlzeiten – Suppen, gedünstetes Wurzelgemüse, Hirse oder Hafer – unterstützen den Organismus besser als Rohkost, die bei Kälte mehr Verdauungsenergie kostet.",
+  "druck_hpa": 1016,
   "vorschau": [
-    {
-      "tag": "So",
-      "datum": "13.12.",
-      "wetter": "Bedeckt",
-      "tmin": 3,
-      "tmax": 8,
-      "druck": 1013
-    },
     {
       "tag": "Mo",
       "datum": "14.12.",
       "wetter": "Bedeckt",
       "tmin": 6,
-      "tmax": 8,
+      "tmax": 9,
       "druck": 1020
     },
     {
@@ -26,8 +18,16 @@
       "datum": "15.12.",
       "wetter": "Bedeckt",
       "tmin": 9,
+      "tmax": 10,
+      "druck": 1023
+    },
+    {
+      "tag": "Mi",
+      "datum": "16.12.",
+      "wetter": "Bedeckt",
+      "tmin": 9,
       "tmax": 9,
-      "druck": 1022
+      "druck": 1024
     }
   ]
 }
