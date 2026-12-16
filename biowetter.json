@@ -1,9 +1,9 @@
 {
   "datum": "16.12.2026",
-  "wetter": "Bedeckt",
-  "temperatur": "9",
-  "tipp": "Heizungsluft trocknet die Schleimhäute aus. Zimmerpflanzen, eine Schale Wasser auf der Heizung oder ein Luftbefeuchter halten die Raumluft feucht und schützen die Atemwege. Nasenspülungen mit Salzwasser sind ein einfaches und hochwirksames Mittel gegen trockene Nasenschleimhäute.",
-  "druck_hpa": 1021,
+  "wetter": "Teils bewölkt",
+  "temperatur": "4",
+  "tipp": "Kälte zieht sich zusammen – auch in der Muskulatur und in den Blutgefäßen. Wer zu Verspannungen oder kalten Händen und Füßen neigt, kann mit Rosmarinbädern oder einem wärmenden Fußbad die periphere Durchblutung anregen. Schüßler-Salz Nr. 7 (Magnesium phosphoricum) wird traditionell bei Kältekrämpfen eingesetzt.",
+  "druck_hpa": 1020,
   "vorschau": [
     {
       "tag": "Do",
@@ -27,7 +27,7 @@
       "wetter": "Bedeckt",
       "tmin": 8,
       "tmax": 8,
-      "druck": 999
+      "druck": 998
     }
   ]
 }
