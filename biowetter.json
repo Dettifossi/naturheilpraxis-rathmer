@@ -1,9 +1,9 @@
 {
   "datum": "18.12.2026",
   "wetter": "Bedeckt",
-  "temperatur": "4",
+  "temperatur": "3",
   "tipp": "Kühle Temperaturen sind ein bewährter Trainingsreiz für das Immunsystem – wenn man sie dosiert nutzt. Wechselduschen nach Kneipp, beginnend warm und endend kühl, können die Durchblutung und die körpereigene Abwehr unterstützen. Wichtig: Im Anschluss gut aufwärmen.",
-  "druck_hpa": 1007,
+  "druck_hpa": 1004,
   "vorschau": [
     {
       "tag": "Sa",
@@ -19,7 +19,7 @@
       "wetter": "Bedeckt",
       "tmin": 6,
       "tmax": 9,
-      "druck": 995
+      "druck": 994
     },
     {
       "tag": "Mo",
@@ -27,7 +27,7 @@
       "wetter": "Bedeckt",
       "tmin": 6,
       "tmax": 6,
-      "druck": 1001
+      "druck": 1000
     }
   ]
 }
