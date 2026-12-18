@@ -1,33 +1,33 @@
 {
-  "datum": "17.12.2026",
+  "datum": "18.12.2026",
   "wetter": "Bedeckt",
-  "temperatur": "7",
-  "tipp": "Der Winter fordert das Immunsystem heraus. Regelmäßige Wechselduschen nach Kneipp – konsequent durchgehalten – gelten als einer der wirksamsten naturheilkundlichen Impulse für die Immunabwehr. Beginnen Sie warm, enden Sie kühl, und trocknen Sie sich danach gut ab.",
-  "druck_hpa": 1014,
+  "temperatur": "4",
+  "tipp": "Kühle Temperaturen sind ein bewährter Trainingsreiz für das Immunsystem – wenn man sie dosiert nutzt. Wechselduschen nach Kneipp, beginnend warm und endend kühl, können die Durchblutung und die körpereigene Abwehr unterstützen. Wichtig: Im Anschluss gut aufwärmen.",
+  "druck_hpa": 1007,
   "vorschau": [
-    {
-      "tag": "Fr",
-      "datum": "18.12.",
-      "wetter": "Bedeckt",
-      "tmin": 7,
-      "tmax": 10,
-      "druck": 1002
-    },
     {
       "tag": "Sa",
       "datum": "19.12.",
       "wetter": "Bedeckt",
       "tmin": 8,
       "tmax": 9,
-      "druck": 992
+      "druck": 991
     },
     {
       "tag": "So",
       "datum": "20.12.",
       "wetter": "Bedeckt",
-      "tmin": 8,
-      "tmax": 8,
-      "druck": 991
+      "tmin": 6,
+      "tmax": 9,
+      "druck": 995
+    },
+    {
+      "tag": "Mo",
+      "datum": "21.12.",
+      "wetter": "Bedeckt",
+      "tmin": 6,
+      "tmax": 6,
+      "druck": 1001
     }
   ]
 }
