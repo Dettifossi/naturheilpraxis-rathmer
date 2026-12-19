@@ -1,9 +1,9 @@
 {
   "datum": "19.12.2026",
   "wetter": "Bedeckt",
-  "temperatur": "8",
+  "temperatur": "6",
   "tipp": "Wetterfühligkeit ist keine Einbildung – der Körper reagiert messbar auf Luftdruckveränderungen. Schüßler-Salz Nr. 5 (Kalium phosphoricum) wird traditionell bei Erschöpfung und Reizbarkeit im Zusammenhang mit Wettereinflüssen eingesetzt. Ausreichend Schlaf ist in diesen Phasen besonders wichtig.",
-  "druck_hpa": 994,
+  "druck_hpa": 995,
   "vorschau": [
     {
       "tag": "So",
@@ -17,9 +17,9 @@
       "tag": "Mo",
       "datum": "21.12.",
       "wetter": "Bedeckt",
-      "tmin": 2,
+      "tmin": 3,
       "tmax": 6,
-      "druck": 1003
+      "druck": 1004
     },
     {
       "tag": "Di",
@@ -27,7 +27,7 @@
       "wetter": "Bedeckt",
       "tmin": 6,
       "tmax": 6,
-      "druck": 1001
+      "druck": 1002
     }
   ]
 }
