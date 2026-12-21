@@ -1,9 +1,9 @@
 {
   "datum": "21.12.2026",
   "wetter": "Bedeckt",
-  "temperatur": "4",
+  "temperatur": "3",
   "tipp": "An kühlen Tagen braucht der Körper etwas mehr Energie für die Wärmeregulation. Warme, leicht verdauliche Mahlzeiten – Suppen, gedünstetes Wurzelgemüse, Hirse oder Hafer – unterstützen den Organismus besser als Rohkost, die bei Kälte mehr Verdauungsenergie kostet.",
-  "druck_hpa": 1007,
+  "druck_hpa": 1006,
   "vorschau": [
     {
       "tag": "Di",
@@ -11,14 +11,14 @@
       "wetter": "Bedeckt",
       "tmin": 4,
       "tmax": 7,
-      "druck": 1006
+      "druck": 1007
     },
     {
       "tag": "Mi",
       "datum": "23.12.",
       "wetter": "Bedeckt",
       "tmin": 6,
-      "tmax": 9,
+      "tmax": 8,
       "druck": 1017
     },
     {
