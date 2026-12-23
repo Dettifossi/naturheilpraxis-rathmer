@@ -35,3 +35,7 @@ Enneagramm-Coaching und psychologische Beratung. Querverlinkt mit dem Verlagshau
 - GitHub Pages ist kostenlos und hat **keine monatliche Build-Minuten-Grenze** (anders als Netlify). Frühere parallele Netlify-Anbindung wurde abgeklemmt; DNS zeigt auf GitHub Pages.
 - Repo wurde **squash-bereinigt** und vom ungenutzten Archivordner befreit → Deploy-Klon nur ~3,6 MB. **So schlank halten, keine Massenbilder committen.**
 - `robots.txt` + `sitemap.xml` vorhanden.
+
+## Suche
+- Suchfeld unter dem Menü: `suche.js`, Index `suche-de.json`/`suche-en.json`.
+- **Nach neuen oder geänderten Seiten (Buch, App, Preis):** `python3 tools/suche_bauen.py` (baut den Index neu und bindet das Skript in neue Seiten ein), dann alles mit committen. Bei Änderungen an `suche.js` die Version `V` im Werkzeug erhöhen und die `?v=` in den Seiten nachziehen.
