@@ -1,18 +1,10 @@
 {
-  "datum": "23.12.2026",
+  "datum": "24.12.2026",
   "wetter": "Bedeckt",
-  "temperatur": "6",
-  "tipp": "Der Winter fordert das Immunsystem heraus. Regelmäßige Wechselduschen nach Kneipp – konsequent durchgehalten – gelten als einer der wirksamsten naturheilkundlichen Impulse für die Immunabwehr. Beginnen Sie warm, enden Sie kühl, und trocknen Sie sich danach gut ab.",
-  "druck_hpa": 1019,
+  "temperatur": "9",
+  "tipp": "Kurze Wintertage und wenig Sonnenlicht führen bei vielen Menschen zu einem Vitamin-D-Mangel. Lassen Sie Ihren Spiegel messen – ein gezieltes Supplementieren in der dunklen Jahreszeit ist einer der sinnvollsten naturheilkundlichen Eingriffe überhaupt.",
+  "druck_hpa": 1018,
   "vorschau": [
-    {
-      "tag": "Do",
-      "datum": "24.12.",
-      "wetter": "Regen",
-      "tmin": 9,
-      "tmax": 10,
-      "druck": 1018
-    },
     {
       "tag": "Fr",
       "datum": "25.12.",
@@ -25,9 +17,17 @@
       "tag": "Sa",
       "datum": "26.12.",
       "wetter": "Bedeckt",
-      "tmin": 12,
+      "tmin": 9,
       "tmax": 12,
-      "druck": 1028
+      "druck": 1026
+    },
+    {
+      "tag": "So",
+      "datum": "27.12.",
+      "wetter": "Teils bewölkt",
+      "tmin": 9,
+      "tmax": 9,
+      "druck": 1017
     }
   ]
 }
