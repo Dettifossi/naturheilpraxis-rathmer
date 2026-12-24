@@ -1,9 +1,9 @@
 {
   "datum": "24.12.2026",
   "wetter": "Bedeckt",
-  "temperatur": "9",
+  "temperatur": "8",
   "tipp": "Kurze Wintertage und wenig Sonnenlicht führen bei vielen Menschen zu einem Vitamin-D-Mangel. Lassen Sie Ihren Spiegel messen – ein gezieltes Supplementieren in der dunklen Jahreszeit ist einer der sinnvollsten naturheilkundlichen Eingriffe überhaupt.",
-  "druck_hpa": 1018,
+  "druck_hpa": 1019,
   "vorschau": [
     {
       "tag": "Fr",
@@ -17,16 +17,16 @@
       "tag": "Sa",
       "datum": "26.12.",
       "wetter": "Bedeckt",
-      "tmin": 9,
+      "tmin": 10,
       "tmax": 12,
       "druck": 1026
     },
     {
       "tag": "So",
       "datum": "27.12.",
-      "wetter": "Teils bewölkt",
-      "tmin": 9,
-      "tmax": 9,
+      "wetter": "Bedeckt",
+      "tmin": 10,
+      "tmax": 10,
       "druck": 1017
     }
   ]
