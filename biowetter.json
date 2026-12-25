@@ -3,7 +3,7 @@
   "wetter": "Bedeckt",
   "temperatur": "12",
   "tipp": "Heizungsluft trocknet die Schleimhäute aus. Zimmerpflanzen, eine Schale Wasser auf der Heizung oder ein Luftbefeuchter halten die Raumluft feucht und schützen die Atemwege. Nasenspülungen mit Salzwasser sind ein einfaches und hochwirksames Mittel gegen trockene Nasenschleimhäute.",
-  "druck_hpa": 1025,
+  "druck_hpa": 1028,
   "vorschau": [
     {
       "tag": "Sa",
@@ -27,7 +27,7 @@
       "wetter": "Bedeckt",
       "tmin": 6,
       "tmax": 6,
-      "druck": 1019
+      "druck": 1018
     }
   ]
 }
