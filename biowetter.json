@@ -1,33 +1,33 @@
 {
-  "datum": "24.12.2026",
+  "datum": "25.12.2026",
   "wetter": "Bedeckt",
-  "temperatur": "9",
-  "tipp": "Kurze Wintertage und wenig Sonnenlicht führen bei vielen Menschen zu einem Vitamin-D-Mangel. Lassen Sie Ihren Spiegel messen – ein gezieltes Supplementieren in der dunklen Jahreszeit ist einer der sinnvollsten naturheilkundlichen Eingriffe überhaupt.",
-  "druck_hpa": 1020,
+  "temperatur": "12",
+  "tipp": "Heizungsluft trocknet die Schleimhäute aus. Zimmerpflanzen, eine Schale Wasser auf der Heizung oder ein Luftbefeuchter halten die Raumluft feucht und schützen die Atemwege. Nasenspülungen mit Salzwasser sind ein einfaches und hochwirksames Mittel gegen trockene Nasenschleimhäute.",
+  "druck_hpa": 1025,
   "vorschau": [
-    {
-      "tag": "Fr",
-      "datum": "25.12.",
-      "wetter": "Bedeckt",
-      "tmin": 10,
-      "tmax": 12,
-      "druck": 1025
-    },
     {
       "tag": "Sa",
       "datum": "26.12.",
       "wetter": "Bedeckt",
-      "tmin": 10,
+      "tmin": 9,
       "tmax": 12,
-      "druck": 1026
+      "druck": 1025
     },
     {
       "tag": "So",
       "datum": "27.12.",
       "wetter": "Bedeckt",
-      "tmin": 10,
-      "tmax": 10,
-      "druck": 1017
+      "tmin": 6,
+      "tmax": 9,
+      "druck": 1018
+    },
+    {
+      "tag": "Mo",
+      "datum": "28.12.",
+      "wetter": "Bedeckt",
+      "tmin": 6,
+      "tmax": 6,
+      "druck": 1019
     }
   ]
 }
