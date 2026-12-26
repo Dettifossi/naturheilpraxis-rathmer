@@ -1,32 +1,32 @@
 {
-  "datum": "25.12.2026",
+  "datum": "26.12.2026",
   "wetter": "Bedeckt",
-  "temperatur": "11",
-  "tipp": "Heizungsluft trocknet die Schleimhäute aus. Zimmerpflanzen, eine Schale Wasser auf der Heizung oder ein Luftbefeuchter halten die Raumluft feucht und schützen die Atemwege. Nasenspülungen mit Salzwasser sind ein einfaches und hochwirksames Mittel gegen trockene Nasenschleimhäute.",
-  "druck_hpa": 1030,
+  "temperatur": "9",
+  "tipp": "Der Winter fordert das Immunsystem heraus. Regelmäßige Wechselduschen nach Kneipp – konsequent durchgehalten – gelten als einer der wirksamsten naturheilkundlichen Impulse für die Immunabwehr. Beginnen Sie warm, enden Sie kühl, und trocknen Sie sich danach gut ab.",
+  "druck_hpa": 1029,
   "vorschau": [
-    {
-      "tag": "Sa",
-      "datum": "26.12.",
-      "wetter": "Bedeckt",
-      "tmin": 9,
-      "tmax": 12,
-      "druck": 1025
-    },
     {
       "tag": "So",
       "datum": "27.12.",
       "wetter": "Bedeckt",
       "tmin": 6,
-      "tmax": 9,
-      "druck": 1018
+      "tmax": 8,
+      "druck": 1017
     },
     {
       "tag": "Mo",
       "datum": "28.12.",
       "wetter": "Bedeckt",
-      "tmin": 6,
-      "tmax": 6,
+      "tmin": 7,
+      "tmax": 10,
+      "druck": 1015
+    },
+    {
+      "tag": "Di",
+      "datum": "29.12.",
+      "wetter": "Bedeckt",
+      "tmin": 7,
+      "tmax": 7,
       "druck": 1018
     }
   ]
