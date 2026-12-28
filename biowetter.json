@@ -1,33 +1,33 @@
 {
-  "datum": "27.12.2026",
+  "datum": "28.12.2026",
   "wetter": "Bedeckt",
-  "temperatur": "4",
-  "tipp": "Bei kühlem Wetter freut sich der Körper über wärmende Kräutertees: Ingwer, Zimt und Thymian gelten traditionell als erwärmend und kreislaufanregend. Ein Becher morgens nüchtern genossen kann den Start in den Tag erleichtern.",
-  "druck_hpa": 1019,
+  "temperatur": "9",
+  "tipp": "Heizungsluft trocknet die Schleimhäute aus. Zimmerpflanzen, eine Schale Wasser auf der Heizung oder ein Luftbefeuchter halten die Raumluft feucht und schützen die Atemwege. Nasenspülungen mit Salzwasser sind ein einfaches und hochwirksames Mittel gegen trockene Nasenschleimhäute.",
+  "druck_hpa": 1014,
   "vorschau": [
-    {
-      "tag": "Mo",
-      "datum": "28.12.",
-      "wetter": "Bedeckt",
-      "tmin": 7,
-      "tmax": 9,
-      "druck": 1014
-    },
     {
       "tag": "Di",
       "datum": "29.12.",
       "wetter": "Bedeckt",
-      "tmin": 6,
+      "tmin": 7,
       "tmax": 8,
       "druck": 1017
     },
     {
       "tag": "Mi",
       "datum": "30.12.",
+      "wetter": "Regen",
+      "tmin": 7,
+      "tmax": 9,
+      "druck": 1004
+    },
+    {
+      "tag": "Do",
+      "datum": "31.12.",
       "wetter": "Bedeckt",
-      "tmin": 8,
-      "tmax": 8,
-      "druck": 1012
+      "tmin": 7,
+      "tmax": 7,
+      "druck": 997
     }
   ]
 }
