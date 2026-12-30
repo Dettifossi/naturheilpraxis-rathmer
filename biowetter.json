@@ -1,17 +1,17 @@
 {
   "datum": "30.12.2026",
   "wetter": "Bedeckt",
-  "temperatur": "8",
-  "tipp": "Kurze Wintertage und wenig Sonnenlicht führen bei vielen Menschen zu einem Vitamin-D-Mangel. Lassen Sie Ihren Spiegel messen – ein gezieltes Supplementieren in der dunklen Jahreszeit ist einer der sinnvollsten naturheilkundlichen Eingriffe überhaupt.",
-  "druck_hpa": 1008,
+  "temperatur": "7",
+  "tipp": "Sinkender Luftdruck – oft spürbar als Schwere im Kopf, Müdigkeit oder Gelenksschmerzen – ist ein Zeichen für den Körper, auf sich zu achten. Weniger Koffein, mehr Wasser und leichte Bewegung in ruhigem Tempo können helfen, die Anpassungsphase gut zu überbrücken.",
+  "druck_hpa": 1001,
   "vorschau": [
     {
       "tag": "Do",
       "datum": "31.12.",
       "wetter": "Bedeckt",
       "tmin": 4,
-      "tmax": 8,
-      "druck": 995
+      "tmax": 7,
+      "druck": 994
     },
     {
       "tag": "Fr",
@@ -19,15 +19,15 @@
       "wetter": "Bedeckt",
       "tmin": 2,
       "tmax": 5,
-      "druck": 990
+      "druck": 989
     },
     {
       "tag": "Sa",
       "datum": "02.01.",
-      "wetter": "Bedeckt",
+      "wetter": "Regen",
       "tmin": 2,
       "tmax": 2,
-      "druck": 984
+      "druck": 982
     }
   ]
 }
