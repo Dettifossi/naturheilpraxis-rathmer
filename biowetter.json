@@ -1,33 +1,33 @@
 {
-  "datum": "30.12.2026",
+  "datum": "31.12.2026",
   "wetter": "Bedeckt",
   "temperatur": "7",
-  "tipp": "Sinkender Luftdruck – oft spürbar als Schwere im Kopf, Müdigkeit oder Gelenksschmerzen – ist ein Zeichen für den Körper, auf sich zu achten. Weniger Koffein, mehr Wasser und leichte Bewegung in ruhigem Tempo können helfen, die Anpassungsphase gut zu überbrücken.",
-  "druck_hpa": 1001,
+  "tipp": "Wetterfühligkeit ist keine Einbildung – der Körper reagiert messbar auf Luftdruckveränderungen. Schüßler-Salz Nr. 5 (Kalium phosphoricum) wird traditionell bei Erschöpfung und Reizbarkeit im Zusammenhang mit Wettereinflüssen eingesetzt. Ausreichend Schlaf ist in diesen Phasen besonders wichtig.",
+  "druck_hpa": 995,
   "vorschau": [
-    {
-      "tag": "Do",
-      "datum": "31.12.",
-      "wetter": "Bedeckt",
-      "tmin": 4,
-      "tmax": 7,
-      "druck": 994
-    },
     {
       "tag": "Fr",
       "datum": "01.01.",
       "wetter": "Bedeckt",
       "tmin": 2,
       "tmax": 5,
-      "druck": 989
+      "druck": 988
     },
     {
       "tag": "Sa",
       "datum": "02.01.",
-      "wetter": "Regen",
+      "wetter": "Bedeckt",
+      "tmin": 1,
+      "tmax": 3,
+      "druck": 992
+    },
+    {
+      "tag": "So",
+      "datum": "03.01.",
+      "wetter": "Bedeckt",
       "tmin": 2,
       "tmax": 2,
-      "druck": 982
+      "druck": 1000
     }
   ]
 }
