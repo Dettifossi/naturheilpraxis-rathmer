@@ -1,9 +1,9 @@
 {
   "datum": "31.12.2026",
   "wetter": "Bedeckt",
-  "temperatur": "7",
-  "tipp": "Wetterfühligkeit ist keine Einbildung – der Körper reagiert messbar auf Luftdruckveränderungen. Schüßler-Salz Nr. 5 (Kalium phosphoricum) wird traditionell bei Erschöpfung und Reizbarkeit im Zusammenhang mit Wettereinflüssen eingesetzt. Ausreichend Schlaf ist in diesen Phasen besonders wichtig.",
-  "druck_hpa": 995,
+  "temperatur": "5",
+  "tipp": "Bei kühlem Wetter freut sich der Körper über wärmende Kräutertees: Ingwer, Zimt und Thymian gelten traditionell als erwärmend und kreislaufanregend. Ein Becher morgens nüchtern genossen kann den Start in den Tag erleichtern.",
+  "druck_hpa": 999,
   "vorschau": [
     {
       "tag": "Fr",
@@ -17,7 +17,7 @@
       "tag": "Sa",
       "datum": "02.01.",
       "wetter": "Bedeckt",
-      "tmin": 1,
+      "tmin": 2,
       "tmax": 3,
       "druck": 992
     },
@@ -25,8 +25,8 @@
       "tag": "So",
       "datum": "03.01.",
       "wetter": "Bedeckt",
-      "tmin": 2,
-      "tmax": 2,
+      "tmin": 3,
+      "tmax": 3,
       "druck": 1000
     }
   ]
